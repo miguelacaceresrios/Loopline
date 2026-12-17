@@ -2,8 +2,6 @@
   <img src="/banner.svg" alt="Loopline" width="100%">
 </p>
 
-# Loopline
-
 Shooter cooperativo dentro de un tren que no termina nunca. Cuatro personajes, cuatro historias, y vagones que se repiten pero nunca son iguales.
 
 > Antes se llamaba **The Alma Protocol**. El proyecto existe desde 2016; este repo es su versión limpia.
